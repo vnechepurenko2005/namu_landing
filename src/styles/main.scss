@@ -1,3 +1,18 @@
-body {
-  margin: 0;
-}
+@import 'utils';
+@import 'typography';
+@import './blocks/page';
+@import './blocks/icons';
+@import './blocks/top-bar';
+@import './blocks/header';
+@import './blocks/nav';
+@import './blocks/shedule';
+@import './blocks/menu';
+@import './blocks/section-title';
+@import './blocks/ticket';
+@import './blocks/event';
+@import './blocks/lecture';
+@import './blocks/actual-events';
+@import './blocks/gallery';
+@import './blocks/subscription';
+@import './blocks/footer';
+@import './blocks/contacts';
